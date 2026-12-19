@@ -5,13 +5,15 @@
 We answer Froese and George’s Question 1 (arXiv:2610.20890v1, §4, p. 23) negatively by transferring the rooted-tree example of Jacobson, Kézdy and Seif (1995), as given by Brown (2019, Fig. 1, p. 4), to path covers. For every N ≥ 13 a distributive path-cover lattice on an N-element base has consecutive rank sizes 11, 10, 11. For Question 2 we characterize the finite lattices that arise by testing pairs of simple quotients. We also compute the Möbius function of every interval.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25420385](https://doi.org/10.5281/zenodo.25420385)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25420384](https://doi.org/10.5281/zenodo.25420384)
 - License: CC-BY-4.0
 - Version: 1
 - Mathesis record: [froese-george-2026-path-cover-rank-question-1](https://mathesis-omega-research.apps.chrono-ai.fun/papers/froese-george-2026-path-cover-rank-question-1?version=1)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). Rank valleys and recognition of path-cover lattices: Froese and George’s questions and Brown’s two-broom counts. Mathesis, version 1. https://mathesis-omega-research.apps.chrono-ai.fun/papers/froese-george-2026-path-cover-rank-question-1?version=1
+Haobo Ma, Wenlin Zhang (2026). Rank valleys and recognition of path-cover lattices: Froese and George’s questions and Brown’s two-broom counts. Mathesis, version 1. https://doi.org/10.5281/zenodo.25420385
 
 ## Statement progress
 
