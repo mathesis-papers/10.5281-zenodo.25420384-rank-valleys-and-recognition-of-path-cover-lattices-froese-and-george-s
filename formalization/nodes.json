@@ -1,0 +1,244 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:froese-george-2026-path-cover-rank-question-1:1:s1",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "975a5afe5f0119d3b92dab7cf761f0b5166ba0e7",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/975a5afe5f0119d3b92dab7cf761f0b5166ba0e7/D5/S3/Combinatorics/Lattices/FroeseGeorgePathCoverRankRefutation.lean"
+      },
+      "lineage": "collected:froese-george-2026-path-cover-rank-question-1:s1",
+      "macros": {
+        "\\Part": "\\operatorname{Part}",
+        "\\cs": "\\operatorname{cs}"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "froese-george-2026-path-cover-rank-question-1",
+      "scope": "in_scope",
+      "statement": "Let $F$ consist of two chains on $p,q$ vertices with respectively $h,l$\nadditional leaves covering their last vertices. Suppose $p\\ge l$ and\n$q\\ge h$, with all parameters positive. Put $s=p+q$. Then\n\\[\n r_{s+j}=\\binom{h+l}{j}+\n \\sum_{i>j}\\left(\\binom hi+\\binom li\\right)\\qquad(j\\ge0)\n\\]\nwith out-of-range binomial coefficients zero. For $(h,l)=(3,2)$ the\nfirst three values are $11,10,11$, and for $(3,3)$ they are $15,14,17$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Rank valleys and recognition of path-cover lattices: Froese and George’s questions and Brown’s two-broom counts",
+      "toolchain": null,
+      "version": 1,
+      "work": "froese-george-2026-path-cover-rank-question-1"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s2",
+      "contributor": null,
+      "identity": "collected:froese-george-2026-path-cover-rank-question-1:1:s2",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "975a5afe5f0119d3b92dab7cf761f0b5166ba0e7",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/975a5afe5f0119d3b92dab7cf761f0b5166ba0e7/D5/S3/Combinatorics/Lattices/FroeseGeorgePathCoverRankRefutation.lean"
+      },
+      "lineage": "collected:froese-george-2026-path-cover-rank-question-1:s2",
+      "macros": {
+        "\\Part": "\\operatorname{Part}",
+        "\\cs": "\\operatorname{cs}"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "froese-george-2026-path-cover-rank-question-1",
+      "scope": "in_scope",
+      "statement": "For every $N\\ge13$, some $N$-element base gives a distributive lattice\nwhose ranks are neither log-concave nor unimodal.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Rank valleys and recognition of path-cover lattices: Froese and George’s questions and Brown’s two-broom counts",
+      "toolchain": null,
+      "version": 1,
+      "work": "froese-george-2026-path-cover-rank-question-1"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s3",
+      "contributor": null,
+      "identity": "collected:froese-george-2026-path-cover-rank-question-1:1:s3",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "975a5afe5f0119d3b92dab7cf761f0b5166ba0e7",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/975a5afe5f0119d3b92dab7cf761f0b5166ba0e7/D5/S3/Combinatorics/Lattices/FroeseGeorgePathCoverRankRefutation.lean"
+      },
+      "lineage": "collected:froese-george-2026-path-cover-rank-question-1:s3",
+      "macros": {
+        "\\Part": "\\operatorname{Part}",
+        "\\cs": "\\operatorname{cs}"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "froese-george-2026-path-cover-rank-question-1",
+      "scope": "in_scope",
+      "statement": "A finite lattice is isomorphic to $\\cs(P)$ for some finite rooted poset\nif and only if it passes both tests.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Rank valleys and recognition of path-cover lattices: Froese and George’s questions and Brown’s two-broom counts",
+      "toolchain": null,
+      "version": 1,
+      "work": "froese-george-2026-path-cover-rank-question-1"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s4",
+      "contributor": null,
+      "identity": "collected:froese-george-2026-path-cover-rank-question-1:1:s4",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "975a5afe5f0119d3b92dab7cf761f0b5166ba0e7",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/975a5afe5f0119d3b92dab7cf761f0b5166ba0e7/D5/S3/Combinatorics/Lattices/FroeseGeorgePathCoverRankRefutation.lean"
+      },
+      "lineage": "collected:froese-george-2026-path-cover-rank-question-1:s4",
+      "macros": {
+        "\\Part": "\\operatorname{Part}",
+        "\\cs": "\\operatorname{cs}"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "froese-george-2026-path-cover-rank-question-1",
+      "scope": "in_scope",
+      "statement": "The distributive members are exactly the downset lattices of rooted forests.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Rank valleys and recognition of path-cover lattices: Froese and George’s questions and Brown’s two-broom counts",
+      "toolchain": null,
+      "version": 1,
+      "work": "froese-george-2026-path-cover-rank-question-1"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s5",
+      "contributor": null,
+      "identity": "collected:froese-george-2026-path-cover-rank-question-1:1:s5",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "975a5afe5f0119d3b92dab7cf761f0b5166ba0e7",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/975a5afe5f0119d3b92dab7cf761f0b5166ba0e7/D5/S3/Combinatorics/Lattices/FroeseGeorgePathCoverRankRefutation.lean"
+      },
+      "lineage": "collected:froese-george-2026-path-cover-rank-question-1:s5",
+      "macros": {
+        "\\Part": "\\operatorname{Part}",
+        "\\cs": "\\operatorname{cs}"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "froese-george-2026-path-cover-rank-question-1",
+      "scope": "in_scope",
+      "statement": "The path covers correspond in reverse order to special subgroups of\n$\\prod_v\\mathrm{Sym}(\\gamma(v))$, the product of the permutation groups\non the path sets. Take the subgroups generated by single-coordinate\ntranspositions they contain and closed under extending such transpositions\nalong edges.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Rank valleys and recognition of path-cover lattices: Froese and George’s questions and Brown’s two-broom counts",
+      "toolchain": null,
+      "version": 1,
+      "work": "froese-george-2026-path-cover-rank-question-1"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s6",
+      "contributor": null,
+      "identity": "collected:froese-george-2026-path-cover-rank-question-1:1:s6",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "975a5afe5f0119d3b92dab7cf761f0b5166ba0e7",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/975a5afe5f0119d3b92dab7cf761f0b5166ba0e7/D5/S3/Combinatorics/Lattices/FroeseGeorgePathCoverRankRefutation.lean"
+      },
+      "lineage": "collected:froese-george-2026-path-cover-rank-question-1:s6",
+      "macros": {
+        "\\Part": "\\operatorname{Part}",
+        "\\cs": "\\operatorname{cs}"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "froese-george-2026-path-cover-rank-question-1",
+      "scope": "in_scope",
+      "statement": "For every interval of $\\cs(P)$,\n\\[\n \\mu(A,B)=\n \\begin{cases}\n \\displaystyle\\prod_{v\\in P}\\prod_{C\\in A_v}\n (-1)^{b(C)-1}(b(C)-1)!, & A\\to B,\\\\\n 0,&\\text{otherwise}.\n \\end{cases}\n\\]\nIn particular the bottom-to-top value is zero unless every vertex\nwith multiple paths is maximal. When this condition holds, the product uses one factor\nper vertex with $b(C)=|\\gamma(v)|$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Rank valleys and recognition of path-cover lattices: Froese and George’s questions and Brown’s two-broom counts",
+      "toolchain": null,
+      "version": 1,
+      "work": "froese-george-2026-path-cover-rank-question-1"
+    }
+  ]
+}

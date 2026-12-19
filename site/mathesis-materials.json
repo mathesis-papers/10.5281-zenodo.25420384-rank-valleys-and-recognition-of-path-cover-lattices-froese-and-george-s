@@ -1,0 +1,14 @@
+{
+  "doi": null,
+  "reading": {
+    "en": "https://papers.trureturing.org/10.5281-zenodo.25420384-rank-valleys-and-recognition-of-path-cover-lattices-froese-and-george-s/en/",
+    "zh": "https://papers.trureturing.org/10.5281-zenodo.25420384-rank-valleys-and-recognition-of-path-cover-lattices-froese-and-george-s/zh/"
+  },
+  "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25420384-rank-valleys-and-recognition-of-path-cover-lattices-froese-and-george-s",
+  "schema": "mathesis.materials.v1",
+  "site_url": "https://papers.trureturing.org/10.5281-zenodo.25420384-rank-valleys-and-recognition-of-path-cover-lattices-froese-and-george-s/",
+  "slides": [],
+  "version": 1,
+  "visualizations": [],
+  "work": "froese-george-2026-path-cover-rank-question-1"
+}

@@ -1,0 +1,315 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={Rank valleys and recognition of path-cover lattices},pdfauthor={Haobo Ma; Wenlin Zhang},pdfsubject={Questions of Froese and George; CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+
+\newcommand{\cs}{\operatorname{cs}}
+\newcommand{\Part}{\operatorname{Part}}
+\title{Rank valleys and recognition of path-cover lattices\\
+\large Froese and George's questions and Brown's two-broom counts}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore;\\\small ChronoAI Pte Ltd, Singapore}
+\date{19 December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We answer Froese and George's Question~1 (arXiv:2610.20890v1, \S4, p.~23)
+negatively by transferring the rooted-tree example of Jacobson, K\'ezdy and Seif
+(1995), as given by Brown (2019, Fig.~1, p.~4), to path covers.
+For every $N\ge13$ a distributive path-cover lattice on an $N$-element base
+has consecutive rank sizes $11,10,11$.
+For Question~2 we characterize the finite lattices that arise by testing pairs of
+simple quotients. We also compute the M\"obius function of every interval.
+\end{abstract}
+
+\section{From subtrees to path covers}
+
+Froese and George ask whether path-cover ranks are always log-concave
+or unimodal \cite[Question~1, p.~23]{FG}. Both properties can fail together.
+Two chains with leaves at their tips suffice. The rank counts are familiar
+from Brown's study of rooted subtrees \cite{B}. The link is the downset
+description of Froese and George \cite[Remark~4, p.~14]{FG}.
+We first give the transfer explicitly. We then recover the relevant part of
+an arbitrary base from its lattice, which yields a recognition test.
+
+Let $P$ be a finite poset with least element $\hat0$. Write $u\lessdot v$
+when $v$ covers $u$, and let $\gamma(v)$ consist of the saturated paths from
+$\hat0$ to $v$, including the trivial path at $\hat0$. We use the rooted
+path splits of \cite[Definition~2, p.~4, and Theorem~1, p.~6]{FG}.
+A member $A$ of $\cs(P)$ assigns a partition $A_v$ to each $\gamma(v)$.
+For $u\lessdot v$, appending $v$ must send each block of $A_u$ into one
+block of $A_v$. We call this condition compatibility. Finer partitions are
+higher in the order. The rank and its multiplicities are
+\[
+ \rho(A)=\sum_{v\in P}(|A_v|-1),\qquad r_k=\#\{A:\rho(A)=k\},
+\]
+since a split has one vertex per block \cite[Corollary~1 and proof, p.~8]{FG}.
+The root convention matters. In Definition~1 of \cite[p.~4]{FG} the path-count
+identity alone would allow a singleton mapping to a maximal vertex of a
+larger base. We work throughout with the lattice used in their \S3.1.
+
+For a rooted forest $F$ ordered by ancestry, adjoin $\hat0$ and two
+incomparable elements $a,b$ covering it. Make each root cover both $a,b$.
+Call the resulting poset $P(F)$. Every forest vertex has two paths, one
+through each of $a,b$. Its partition either separates or merges them.
+A merged pair stays merged along every upward edge. Thus the separated
+vertices form a downset, a set containing every predecessor in $F$ of each
+of its vertices. Conversely any downset works, since the edges entering
+the roots start at singleton path sets. Inclusion gives refinement and
+cardinality gives rank. Union and intersection give a distributive lattice.
+
+Adjoining a common root to $F$ identifies these downsets with connected
+induced subtrees containing that root, by adding the root to the chosen
+set. The subtree size is $k+1$ at rank $k$. Several leaves may occur in
+one downset, so no assumption that a downset is a path is needed.
+
+\begin{theorem}
+Let $F$ consist of two chains on $p,q$ vertices with respectively $h,l$
+additional leaves covering their last vertices. Suppose $p\ge l$ and
+$q\ge h$, with all parameters positive. Put $s=p+q$. Then
+\[
+ r_{s+j}=\binom{h+l}{j}+
+ \sum_{i>j}\left(\binom hi+\binom li\right)\qquad(j\ge0)
+\]
+with out-of-range binomial coefficients zero. For $(h,l)=(3,2)$ the
+first three values are $11,10,11$, and for $(3,3)$ they are $15,14,17$.
+\end{theorem}
+\begin{proof}
+Both chains complete contribute the first term. If the first chain lacks
+$d>0$ vertices, the second must supply $j+d$ leaves. Every positive $d$
+with $j+d\le l$ occurs since $p\ge l$. Interchanging the chains gives
+the other sum. Two incomplete chains cannot reach rank $s$.
+\end{proof}
+
+\begin{corollary}
+For every $N\ge13$, some $N$-element base gives a distributive lattice
+whose ranks are neither log-concave nor unimodal.
+\end{corollary}
+\begin{proof}
+Take $(h,l,p,q)=(3,2,2,N-10)$. Then $N=3+s+h+l$.
+The strict dip at $s+1$ also gives $10^2<11^2$.
+\end{proof}
+
+The case $N=13$ uses the tree Brown attributes to Jacobson, K\'ezdy and
+Seif \cite[pp.~3--5, Fig.~1]{B}. Our Theorem~1 specializes Brown's
+two-broom count \cite[Prop.~8, p.~6, and Eq.~(1), p.~8]{B}.
+The symmetric choice $h=l=p=q=3$ gives the $15$-vertex example at
+ranks $6,7,8$. Taking $p=3$ and $q=N-12$ preserves that triple for
+all $N\ge15$.
+
+\section{Recognizing the lattice}
+
+Question~2 of \cite[\S4, p.~23]{FG} asks which lattices occur.
+We give a finite test on a lattice $L$ alone. Its coordinates will
+recover the poset with path counts in \cite[Proposition~7, p.~14]{FG}.
+
+Write $\Part(X)$ for partitions of $X$ with the above order, bottom
+one block and top discrete. A lattice congruence is an equivalence relation
+preserved by meet and join. Index the maximal proper congruences of $L$
+by $v\in V$ and write $\pi_v$ for the quotient maps. For distinct indices
+declare $u<v$ if no $x\in L$ has $\pi_u(x)$ bottom and $\pi_v(x)$ top.
+Use the following tests in order.
+
+\begin{enumerate}
+\item The maps jointly separate points, $<$ is a strict partial order,
+and each quotient is isomorphic to $\Part(X_v)$ for some finite $X_v$
+of size at least two.
+\item Choose such identifications and injections $f_{uv}:X_u\to X_v$
+for covers in $V$, with disjoint incoming images at each $v$.
+For every pair of distinct indices the image of $(\pi_u,\pi_v)$ must
+be exactly the following set. For incomparable indices take the full
+product. For $u<v$ take all pairs $(A_u,A_v)$ for which every composite
+along a saturated chain from $u$ to $v$ sends each $A_u$-block into an
+$A_v$-block. One simultaneous choice must work for all pairs.
+\end{enumerate}
+These are finite conditions since the height of $\Part(X_v)$ is
+$|X_v|-1$, by splitting one block at a time.
+
+\begin{theorem}
+A finite lattice is isomorphic to $\cs(P)$ for some finite rooted poset
+if and only if it passes both tests.
+\end{theorem}
+
+\begin{proof}
+First take a path-cover lattice. Keep the vertices $v$ with
+$|\gamma(v)|\ge2$. They form an upset since extension is injective.
+On their path sets the edge maps are extensions, with disjoint images
+by penultimate vertex. Discarded coordinates impose no restriction.
+The families form a sublattice of the product. Indeed, intersection of
+equivalence relations preserves compatibility, as does taking the
+equivalence generated by their union, since extensions carry chains
+of related pairs to chains of related pairs.
+
+A partial family on any subset extends precisely when it respects all
+chain composites between specified vertices. At each unspecified vertex
+take the equivalence generated by all images of equivalent pairs from
+specified vertices below it. These generators propagate over each edge,
+and at a specified target they are already identified by hypothesis.
+This proves the assertion, including surjectivity of each projection.
+It gives the stated pair images and recovers the order, since a composite
+injection cannot send a whole set of size at least two into a singleton.
+
+We verify that the projections give exactly the required quotients.
+A partition lattice on at least two points is simple, meaning that
+its only congruences are equality and the universal relation. Indeed,
+a nontrivial congruence identifies two partitions differing on some
+pair $i,j$. Joining both with the partition $e_{ij}$ merging just
+this pair identifies $e_{ij}$ with top. For any third point $k$,
+meeting this identification with $e_{ik}$ and then joining with
+$e_{jk}$ identifies $e_{jk}$ with top. By symmetry and repetition all
+single merges collapse, and their meets give all partitions.
+
+Thus the coordinate kernels are maximal proper congruences. They are
+distinct since any coordinate can vary alone by setting all strict
+predecessors discrete and all other coordinates outside it indiscrete.
+For completeness, congruences of a lattice obey
+$\alpha\cap(\beta\vee\delta)=(\alpha\cap\beta)\vee(\alpha\cap\delta)$.
+Indeed, if $x$ and $y$ are $\alpha$-equivalent and linked by a chain
+of $\beta$- or $\delta$-steps, replace each term $z$ by
+\[
+ M(x,y,z)=(x\wedge y)\vee(y\wedge z)\vee(z\wedge x).
+\]
+The endpoints stay fixed, each step retains its relation and all terms
+are now $\alpha$-equivalent to $x$, since $M(x,x,z)=x$.
+The reverse inclusion is immediate. By distributivity, joining a maximal
+proper congruence with the intersection of all coordinate kernels
+gives the intersection of its joins with them. The left side is proper
+since the kernels separate points. Some join is therefore proper,
+forcing equality with that kernel.
+
+Conversely, given the test data, keep the poset $V$ and add a least
+element. For each point of $X_v$ outside the incoming images add a
+distinct vertex covering the least element and covered by $v$.
+Take the transitive closure. These edges and the old covers remain
+covers, and every minimal $v$ has new predecessors. Induction upwards
+identifies paths to $v$ with $X_v$ by last edge, using the chosen
+injections. All new vertices have unique paths.
+
+The quotient image of $L$ lies in the compatible families by the edge
+tests. Each compatible tuple occurs on any two coordinates by the pair
+test, and on one by surjectivity. To match it on $k\ge3$ coordinates,
+choose three elements each matching on $k-1$ of them, omitting a
+different coordinate each time. Their $M$ matches on all $k$, because
+it returns any repeated argument. Induction proves surjectivity, and
+separation gives the isomorphism. For $V$ empty, separation forces the
+one-element lattice, realized by the least element alone.
+\end{proof}
+
+\begin{corollary}
+The distributive members are exactly the downset lattices of rooted forests.
+\end{corollary}
+\begin{proof}
+This recovers \cite[Theorem~4 and Remark~4, pp.~13--14]{FG}.
+Three or more paths give a nondistributive quotient, since the partitions
+varying on three points alone form a five-element diamond. With two paths
+at every retained vertex, disjointness allows at most one incoming edge
+there. The separated vertices again give all downsets. Section~1 gives
+the converse.
+\end{proof}
+
+\begingroup\raggedright\paragraph{Formal scope.}
+The \href{https://github.com/the-omega-institute/trureturing/blob/975a5afe5f0119d3b92dab7cf761f0b5166ba0e7/D5/S3/Combinatorics/Lattices/FroeseGeorgePathCoverRankRefutation.lean}{Lean formalization}
+covers the symmetric $15$-vertex example. In the namespace \texttt{Branch},
+\texttt{idealEquiv} gives the order isomorphism with pairs of downsets,
+\mbox{\nolinkurl{idealEquiv_preserves_rank}} gives the rank formula, and
+\mbox{\nolinkurl{witness_rank_counts}} gives the three counts. The theorem
+\texttt{result} negates the universal disjunction. The general counts
+and structural results have written proofs. The programs check finite examples.\par\endgroup
+
+\newpage
+\begin{corollary}
+The path covers correspond in reverse order to special subgroups of
+$\prod_v\mathrm{Sym}(\gamma(v))$, the product of the permutation groups
+on the path sets. Take the subgroups generated by single-coordinate
+transpositions they contain and closed under extending such transpositions
+along edges.
+\end{corollary}
+\begin{proof}
+Extend a transposition by swapping the two extended paths at the next
+vertex, fixing everything else. To a family assign all permutations
+preserving each block setwise. They are generated by transpositions
+within blocks, and compatibility gives extension closure. Conversely,
+at each coordinate join two paths by an edge if their transposition
+belongs to the subgroup. Swaps along a connected path generate the
+swap of its endpoints by conjugation. Thus the components give blocks
+with all internal swaps present. Extension closure makes these partitions
+compatible, and the generation condition recovers the subgroup.
+\end{proof}
+This gives the special-subobject correspondence sought in
+\cite[\S4, p.~23]{FG}, with extra structure supplied by the extension maps.
+
+\section{The M\"obius function}
+
+We answer the M\"obius question of \cite[\S4, p.~23]{FG} directly from the base.
+For $A\le B$ let $b(C)$ count the $B_v$-blocks in a block $C$ of
+$A_v$. Write $A\to B$ if every edge extension sends each $A_u$-block
+into a single $B_v$-block. This mixes the two endpoints of the interval.
+
+\begin{theorem}
+For every interval of $\cs(P)$,
+\[
+ \mu(A,B)=
+ \begin{cases}
+ \displaystyle\prod_{v\in P}\prod_{C\in A_v}
+ (-1)^{b(C)-1}(b(C)-1)!, & A\to B,\\
+ 0,&\text{otherwise}.
+ \end{cases}
+\]
+In particular the bottom-to-top value is zero unless every vertex
+with multiple paths is maximal. When this condition holds, the product uses one factor
+per vertex with $b(C)=|\gamma(v)|$.
+\end{theorem}
+\begin{proof}
+In the full product of partition lattices the displayed product gives
+the M\"obius function. Indeed the interval splits over the blocks $C$,
+each factor partitioning the $b(C)$ smaller blocks. On $d$ points
+the signed factorial $(-1)^{d-1}(d-1)!$ gives the bottom-to-top value.
+To see this, sum the products of signed factorials of block sizes over
+all partitions. Grouping permutations by their cycle supports gives
+exactly this sum of signs, hence zero for $d>1$ and one for $d=1$.
+This verifies the M\"obius recurrence from the top, and sums over
+products factor.
+
+Now sum the proposed formula over $A\le D\le B$ for fixed $A$.
+The contributing $D$ satisfy $A\to D$, which already ensures
+compatibility since $D$ refines $A$. They form a full product interval
+$[A,E]$. At $v$, generate $E_v$ from the pairs identified by $B_v$
+together with all pairs forced by incoming extensions of $A$-blocks.
+All these pairs are identified by $A_v$, and precisely the coarsenings
+of $E_v$ between the bounds are allowed. If $A<B$, choose a minimal
+vertex where they differ. All lower partitions agree, so compatibility
+of $B$ gives $E_v=B_v\ne A_v$. The sum therefore vanishes by the
+product recurrence. For $A=B$ it is one. Finally a whole path set
+maps into a singleton along an edge exactly when its size is one.
+\end{proof}
+
+\begin{thebibliography}{9}
+\bibitem{B} Tricia Muldoon Brown,
+\emph{On the unimodality of convolutions of sequences of binomial coefficients},
+J. Integer Seq. \textbf{22} (2019),
+\href{https://cs.uwaterloo.ca/journals/JIS/VOL22/Brown/brown4.pdf}{Article 19.2.8}.
+\bibitem{FG} Matteus Froese and Ian George,
+\emph{Path Covering Spaces of Posets} (2026).
+\href{https://arxiv.org/pdf/2610.20890v1}{arXiv:2610.20890v1}.
+\end{thebibliography}
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).
+\end{document}

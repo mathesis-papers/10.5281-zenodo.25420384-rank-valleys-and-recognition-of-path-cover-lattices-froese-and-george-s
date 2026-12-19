@@ -1,0 +1,31 @@
+{
+  "archive_bytes": 9557,
+  "archive_sha256": "38447dd030c398f087cd3b2f223aad786bcd1eb24cd001f2cacf77e1f5fdad24",
+  "format": "zip",
+  "gap": null,
+  "members": {
+    "versions/v1/manuscript/README.txt": {
+      "archive_path": "README.txt",
+      "bytes": 1118,
+      "sha256": "b579c65bfaa57c6c63e67bbaa55535cd1c0ab26be1add63778dcad76704dd2f9"
+    },
+    "versions/v1/manuscript/check.py": {
+      "archive_path": "check.py",
+      "bytes": 1481,
+      "sha256": "610827e1eb0c20297132eb3d87e569999e480906d2865538c09db568a96afe5f"
+    },
+    "versions/v1/manuscript/intervals.py": {
+      "archive_path": "intervals.py",
+      "bytes": 2674,
+      "sha256": "777fa1a6582851e97447f2ed00bf17670ba977ce92b41bb3638dc7d53ce21949"
+    },
+    "versions/v1/manuscript/note.tex": {
+      "archive_path": "note.tex",
+      "bytes": 15698,
+      "sha256": "2fd533b71efab0c8feb9408547196454af25952010c47c7472566ee4b93116bf"
+    }
+  },
+  "schema": "mathesis.manuscript-members.v1",
+  "state": "available",
+  "version": 1
+}
